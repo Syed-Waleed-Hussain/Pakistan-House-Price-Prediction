@@ -18,7 +18,7 @@ The dataset used is based on Pakistan's real estate market (Zameen.com) sourced 
 * **Features Used:** `Area` (Size), `Bedrooms`, `Location`
 * **Target Variable:** `Price`
 
-*(If using a specific Kaggle link, add it here: [Dataset Link](insert_link_here))*
+*https://www.kaggle.com/datasets/jillanisofttech/pakistan-house-price-dataset*
 
 ## ⚙️ Model & Methodology
 1. **Smart Feature Engineering:** Automatic separation of numeric and categorical features.
